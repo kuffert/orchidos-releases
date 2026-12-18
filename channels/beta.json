@@ -1,7 +1,7 @@
 {
-  "versionCode": 703,
-  "versionName": "0.7.3",
-  "apkUrl": "https://github.com/kuffert/orchidos-releases/releases/download/v0.7.3/orchidos-0.7.3.apk",
-  "sha256": "18033ef4a41844093ff74a26a8580c04e203bd98594be2595dcafcd0706df334",
-  "notes": "New OrchidOS app icon and TV banner, and the icon beside the title."
+  "versionCode": 704,
+  "versionName": "0.7.4",
+  "apkUrl": "https://github.com/kuffert/orchidos-releases/releases/download/v0.7.4/orchidos-0.7.4.apk",
+  "sha256": "8a925d3b62f43516df85f96bfde6b70b9e6979491e3f27d98c0126d86a5de0e0",
+  "notes": "Three time-of-day photos, plus safety and reliability fixes."
 }
